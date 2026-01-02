@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LxGraphics | Premium Design Studio</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">LxGraphics.</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#booking" class="nav-cta">Book</a></li>
+        </ul>
+        <div class="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero-section">
+        <div class="hero-content fade-in">
+            <h1>Elevate Your Aesthetic</h1>
+            <p>Minimalist design solutions for luxury brands and visionary entrepreneurs.</p>
+            <a href="#booking" class="btn-primary">Book Consultation</a>
+        </div>
+    </header>
+
+    <section id="about" class="section-padding">
+        <div class="container fade-in">
+            <h2 class="section-title">The Designer</h2>
+            <div class="about-content">
+                <p>I believe that silence speaks volumes. At LxGraphics, we strip away the unnecessary to reveal the essence of your brand. My work is rooted in precision, typography, and the luxury of whitespace.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="section-padding bg-light">
+        <div class="container">
+            <h2 class="section-title fade-in">Curated Services</h2>
+            <div class="services-grid">
+                <div class="service-card fade-in">
+                    <h3>Brand Identity</h3>
+                    <p>Comprehensive logo suites, color palettes, and typography selection.</p>
+                    <span class="price">From $1,200</span>
+                </div>
+                <div class="service-card fade-in">
+                    <h3>Web Design</h3>
+                    <p>Responsive, high-fidelity UI/UX design for web and mobile.</p>
+                    <span class="price">From $2,500</span>
+                </div>
+                <div class="service-card fade-in">
+                    <h3>Editorial Layout</h3>
+                    <p>Lookbooks, brochures, and business card design.</p>
+                    <span class="price">From $800</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="section-padding">
+        <div class="container">
+            <h2 class="section-title fade-in">Selected Works</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item fade-in"><img src="https://images.unsplash.com/photo-1600607686527-6fb886090705?auto=format&fit=crop&w=800&q=80" alt="Minimalist branding"></div>
+                <div class="gallery-item fade-in"><img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=800&q=80" alt="Web design mockup"></div>
+                <div class="gallery-item fade-in"><img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=800&q=80" alt="Art gallery aesthetic"></div>
+                <div class="gallery-item fade-in"><img src="https://images.unsplash.com/photo-1596522354195-e84e9415d31d?auto=format&fit=crop&w=800&q=80" alt="Typography layout"></div>
+                <div class="gallery-item fade-in"><img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=800&q=80" alt="Abstract design"></div>
+                <div class="gallery-item fade-in"><img src="https://images.unsplash.com/photo-1614853316476-de00d14cb1fc?auto=format&fit=crop&w=800&q=80" alt="Packaging design"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="booking" class="section-padding bg-charcoal">
+        <div class="container fade-in">
+            <h2 class="section-title text-white">Begin the Process</h2>
+            <form id="bookingForm" class="booking-form">
+                <div class="form-group">
+                    <input type="text" id="name" required placeholder="Your Name">
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" required placeholder="Email Address">
+                </div>
+                <div class="form-group">
+                    <select id="service" required>
+                        <option value="" disabled selected>Select Service</option>
+                        <option value="brand">Brand Identity</option>
+                        <option value="web">Web Design</option>
+                        <option value="editorial">Editorial Layout</option>
+                    </select>
+                </div>
+                <div class="form-group-row">
+                    <input type="date" id="date" required>
+                    <input type="time" id="time" required>
+                </div>
+                <button type="submit" class="btn-submit">Submit Request</button>
+            </form>
+            <div id="formMessage" class="form-message"></div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <h3>LxGraphics.</h3>
+            <div class="socials">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-pinterest"></i></a>
+            </div>
+            <p>Los Angeles, CA &bull; Available Worldwide</p>
+            <p class="copyright">&copy; 2025 LxGraphics. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
